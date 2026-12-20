@@ -1,0 +1,23 @@
+# Keep private identity references and large media out of public Git.
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.webp
+**/*.gif
+**/*.mp4
+**/*.mov
+**/*.wav
+**/*.mp3
+**/*.m4a
+**/*.aac
+**/*.zip
+**/*.psd
+**/*.aep
+**/*.drp
+**/*.prproj
+**/.DS_Store
+.env
+.env.*
+!*.example
+# Add to Git LFS or explicitly whitelist only shareable images when necessary.
+/.vs
